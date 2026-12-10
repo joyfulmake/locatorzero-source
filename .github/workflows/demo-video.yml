@@ -24,3 +24,4 @@ jobs:
         with:
           name: demo-video
           path: docs/media/locatorzero-demo.*
+          retention-days: 3

@@ -97,6 +97,8 @@ jobs:
         with:
           name: LocatorZero-${{ matrix.target }}
           if-no-files-found: error
+          # Kept briefly: the release job reads them in the same run, and tagged builds are kept as release assets.
+          retention-days: 3
           path: |
             desktop/src-tauri/target/${{ matrix.target }}/release/bundle/deb/*.deb
             desktop/src-tauri/target/${{ matrix.target }}/release/bundle/rpm/*.rpm
